@@ -1,0 +1,421 @@
+"respondent_id","region","respondent_role","experience_yrs","building_type","building_age_yrs","contractor_category","D1","D2","D3","D4","M1","M2","M3","M4","W1","W2","W3","W4","X1","X2","X3","X4","C1","C2","C3","C4","P1","P2","P3","P4"
+"R001","Central","Quantity Surveyor",12,"Commercial",28,"NCA6",4,4,4,3,1,3,2,3,1,2,2,2,1,2,1,4,3,3,3,1,2,1,1,1
+"R002","Western","Engineer",18,"Residential",32,"NCA3",3,4,4,4,5,5,5,5,5,5,5,4,3,3,2,3,4,2,2,4,3,4,4,4
+"R003","Nairobi","Contractor",8,"Commercial",27,"NCA7",3,3,2,4,3,3,2,4,5,4,5,4,2,1,3,3,4,3,4,3,2,2,3,2
+"R004","Central","Contractor",1,"Commercial",1,"NCA4",3,3,4,4,2,3,3,4,1,2,2,1,2,1,1,2,4,4,5,3,2,2,2,2
+"R005","Eastern","Architect",19,"Institutional",2,"NCA6",5,4,5,5,4,4,4,3,5,4,4,5,3,5,3,3,4,3,2,3,3,2,3,4
+"R006","Eastern","Site Supervisor",8,"Institutional",14,"NCA3",5,4,4,4,2,3,2,2,5,5,4,5,5,3,3,5,3,4,4,4,5,4,5,5
+"R007","Eastern","Contractor",8,"Commercial",1,"NCA1",5,4,5,4,4,5,4,3,4,4,3,4,5,3,5,2,3,4,4,3,4,4,5,5
+"R008","Nairobi","Engineer",19,"Commercial",14,"NCA5",3,4,2,3,2,1,3,1,5,4,2,2,2,1,3,2,4,4,4,5,1,2,2,1
+"R009","Nairobi","Contractor",12,"Institutional",6,"NCA2",1,1,3,1,3,3,3,3,5,4,5,4,3,5,2,2,4,2,3,3,3,3,3,3
+"R010","Nyanza","Contractor",11,"Commercial",3,"NCA7",3,2,2,2,5,3,4,4,2,1,2,2,4,3,3,4,4,4,3,4,3,5,3,3
+"R011","Rift Valley","Contractor",2,"Residential",8,"NCA3",1,1,3,1,5,4,5,4,5,3,4,4,3,3,2,2,2,3,4,2,3,3,3,3
+"R012","Rift Valley","Engineer",15,"Residential",10,"NCA4",3,3,3,3,4,4,3,4,3,5,4,3,2,3,4,5,2,3,3,3,4,3,4,4
+"R013","Coast","Engineer",20,"Institutional",9,"NCA2",4,3,5,4,5,5,3,4,4,3,4,5,5,5,5,5,5,4,3,4,4,4,3,4
+"R014","Rift Valley","Contractor",12,"Institutional",10,"NCA1",4,1,4,4,3,4,3,2,2,2,1,4,3,3,4,4,4,4,3,3,2,4,4,4
+"R015","Western","Engineer",10,"Commercial",1,"NCA7",1,1,1,1,4,3,3,5,1,1,2,2,2,3,2,3,2,3,2,2,3,3,1,2
+"R016","Rift Valley","Contractor",16,"Commercial",6,"NCA6",4,3,4,5,3,3,3,3,4,2,4,3,5,4,4,4,3,2,3,3,4,5,4,3
+"R017","Nairobi","Quantity Surveyor",6,"Commercial",36,"NCA3",3,3,2,2,2,2,NA,2,5,4,3,4,2,4,2,2,1,2,2,2,1,1,1,1
+"R018","Rift Valley","Contractor",16,"Residential",15,"NCA3",4,3,4,2,2,5,3,2,2,2,2,2,3,4,3,4,3,1,2,2,2,3,4,4
+"R019","Rift Valley","Site Supervisor",10,"Residential",3,"NCA1",3,1,1,2,2,2,2,1,2,1,3,2,1,1,1,1,2,3,2,2,2,2,1,2
+"R020","Rift Valley","Contractor",1,"Institutional",1,"NCA4",1,1,2,1,3,4,1,4,2,2,2,2,1,1,2,1,3,3,3,4,3,3,3,2
+"R021","Rift Valley","Engineer",2,"Institutional",35,"NCA8",4,5,4,4,2,2,2,1,1,2,2,3,3,3,3,4,2,3,3,2,3,2,3,2
+"R022","Central","Quantity Surveyor",1,"Commercial",8,"NCA3",3,4,4,3,5,5,5,5,1,3,2,2,2,3,2,3,3,2,2,2,4,4,2,4
+"R023","Nyanza","Engineer",22,"Residential",1,"NCA6",4,4,4,5,2,3,3,2,3,2,2,2,3,4,5,4,4,4,2,2,2,3,3,2
+"R024","Coast","Engineer",8,"Commercial",15,"NCA6",3,4,4,2,3,5,1,2,3,5,3,3,2,3,4,3,3,2,3,2,2,3,3,3
+"R025","Eastern","Contractor",1,"Residential",33,"NCA5",4,4,4,4,2,4,5,5,3,4,4,4,5,5,5,5,3,4,3,3,3,3,4,4
+"R026","Rift Valley","Architect",8,"Residential",16,"NCA2",2,1,2,1,2,1,2,2,1,3,3,2,4,4,5,3,2,2,2,1,1,2,3,1
+"R027","Central","Contractor",16,"Commercial",4,"NCA1",3,4,2,3,1,1,2,4,4,3,4,4,4,5,4,5,5,5,4,4,5,4,5,5
+"R028","Central","Contractor",12,"Commercial",17,"NCA5",4,4,5,3,3,4,3,2,3,4,4,3,3,1,2,3,1,3,1,2,4,3,4,4
+"R029","Nairobi","Contractor",15,"Residential",15,"NCA6",2,1,1,2,3,3,3,3,3,1,3,2,4,2,1,2,4,2,2,3,1,1,1,3
+"R030","Coast","Contractor",12,"Residential",3,"NCA7",2,4,2,2,2,4,3,4,2,2,4,2,2,4,3,5,5,5,5,5,3,5,5,3
+"R031","Nyanza","Contractor",21,"Residential",6,"NCA2",2,1,2,2,1,2,2,2,3,3,5,2,4,2,4,3,1,1,2,1,4,4,3,4
+"R032","Central","Engineer",16,"Residential",1,"NCA1",2,2,4,3,4,3,4,5,4,3,5,4,1,1,1,1,3,4,3,3,3,3,4,3
+"R033","Eastern","Engineer",10,"Residential",6,"NCA8",4,3,2,3,2,2,2,3,2,2,4,3,4,3,5,3,4,3,2,3,3,3,4,3
+"R034","Rift Valley","Contractor",7,"Residential",26,"NCA1",4,4,5,4,1,1,2,2,2,2,4,3,2,3,2,3,3,3,3,2,2,1,3,2
+"R035","Central","Contractor",15,"Commercial",29,"NCA7",2,3,3,2,4,2,4,4,4,5,4,5,3,3,5,4,3,3,4,3,2,3,3,4
+"R036","Nairobi","Architect",8,"Residential",7,"NCA3",3,4,2,4,5,4,3,5,5,5,3,5,5,5,4,5,4,4,2,4,5,4,4,5
+"R037","Central","Contractor",12,"Residential",50,"NCA4",3,3,3,3,3,3,4,4,2,3,2,4,4,3,3,3,2,2,3,1,1,1,2,1
+"R038","Coast","Engineer",14,"Institutional",1,"NCA5",4,2,3,2,3,2,3,1,3,3,3,2,2,2,2,4,2,3,2,2,4,3,3,3
+"R039","Central","Quantity Surveyor",15,"Residential",23,"NCA7",3,2,4,3,2,1,2,2,3,4,3,3,4,3,2,4,2,2,3,1,2,2,2,3
+"R040","Rift Valley","Engineer",6,"Residential",14,"NCA1",2,4,3,2,4,5,3,3,3,2,2,2,3,1,4,3,5,4,4,3,2,2,2,3
+"R041","Nyanza","Contractor",14,"Institutional",6,"NCA7",3,1,4,2,3,4,3,2,2,3,3,3,4,5,3,4,5,4,4,5,4,3,2,3
+"R042","Nyanza","Contractor",18,"Residential",22,"NCA7",2,4,2,2,4,4,4,3,2,2,1,1,3,3,5,3,4,3,3,3,2,1,3,4
+"R043","Central","Contractor",10,"Residential",16,"NCA5",3,4,4,3,4,4,4,4,3,3,2,2,3,3,3,4,4,3,4,3,2,4,2,2
+"R044","Nairobi","Engineer",15,"Residential",2,"NCA5",4,5,5,5,4,5,4,5,4,2,3,3,5,5,5,5,3,3,3,3,5,5,5,5
+"R045","Nyanza","Architect",15,"Residential",12,"NCA3",1,2,3,1,2,1,1,3,4,4,2,4,2,3,1,2,1,1,1,1,3,4,4,4
+"R046","Western","Contractor",8,"Commercial",16,"NCA7",1,3,3,3,3,3,4,3,3,5,NA,5,4,4,4,4,2,3,2,2,1,1,3,2
+"R047","Eastern","Site Supervisor",15,"Residential",4,"NCA4",5,3,4,4,4,4,3,5,3,4,3,3,4,4,2,4,5,5,5,4,4,4,3,4
+"R048","Nairobi","Contractor",7,"Commercial",31,"NCA2",4,4,3,3,5,3,5,3,5,5,2,4,5,5,5,5,5,4,5,4,5,5,3,5
+"R049","Western","Contractor",10,"Institutional",3,"NCA8",3,4,5,3,5,4,5,4,4,4,4,4,5,5,5,5,5,4,5,5,4,3,3,3
+"R050","Eastern","Contractor",5,"Residential",1,"NCA5",4,4,5,5,3,3,2,4,5,5,5,NA,5,2,3,5,2,3,4,3,4,5,5,5
+"R051","Central","Contractor",11,"Residential",9,"NCA8",3,3,3,4,4,4,3,4,3,2,2,3,NA,4,3,4,3,4,3,3,4,4,4,4
+"R052","Rift Valley","Quantity Surveyor",12,"Commercial",1,"NCA2",3,3,3,2,3,2,2,5,5,5,3,4,5,4,1,2,2,2,3,2,3,3,4,3
+"R053","Coast","Engineer",10,"Residential",16,"NCA6",3,2,4,2,3,2,2,4,2,3,3,2,3,4,2,4,4,4,3,4,4,4,4,4
+"R054","Eastern","Engineer",3,"Residential",46,"NCA8",2,1,2,1,3,5,4,3,1,2,1,3,2,3,4,3,4,5,4,3,3,1,2,2
+"R055","Central","Site Supervisor",3,"Residential",14,"NCA3",2,2,2,2,3,1,2,2,3,4,3,4,2,5,4,3,5,4,3,4,3,3,4,3
+"R056","Coast","Site Supervisor",13,"Residential",10,"NCA3",1,1,3,1,3,2,3,2,2,1,2,1,3,2,2,2,2,1,1,1,3,1,1,1
+"R057","Western","Architect",18,"Commercial",10,"NCA3",4,4,5,4,3,3,3,2,3,4,5,3,1,3,2,3,3,3,3,5,4,3,3,4
+"R058","Western","Architect",14,"Residential",4,"NCA3",4,3,4,3,2,2,2,1,5,5,4,5,5,3,4,3,3,4,2,2,3,3,4,3
+"R059","Nairobi","Engineer",11,"Commercial",10,"NCA7",3,4,5,4,4,5,4,4,5,4,4,5,2,4,4,4,4,3,3,5,5,4,4,4
+"R060","Coast","Site Supervisor",9,"Commercial",1,"NCA6",4,3,2,3,3,3,3,2,1,4,4,5,1,2,1,2,2,2,3,2,5,4,4,3
+"R061","Western","Architect",16,"Residential",5,"NCA8",5,5,4,5,4,2,4,5,4,3,5,NA,4,5,4,4,3,4,3,2,5,3,4,3
+"R062","Nairobi","Contractor",6,"Residential",4,"NCA7",3,4,3,2,3,3,2,4,3,3,3,3,3,2,3,4,5,3,4,4,3,3,5,5
+"R063","Coast","Quantity Surveyor",20,"Institutional",19,"NCA7",3,4,2,3,4,1,3,2,2,2,1,4,2,1,2,1,3,2,4,4,2,2,2,3
+"R064","Rift Valley","Contractor",3,"Residential",4,"NCA6",3,3,4,3,4,5,3,4,2,5,2,4,3,3,2,4,2,3,5,3,2,3,3,3
+"R065","Nyanza","Quantity Surveyor",6,"Commercial",33,"NCA2",3,5,4,5,3,1,2,2,4,4,5,5,4,2,3,3,4,2,4,4,3,4,4,4
+"R066","Nairobi","Architect",1,"Commercial",6,"NCA1",5,2,4,4,2,3,4,4,3,4,3,2,2,1,3,2,3,4,4,3,2,3,3,2
+"R067","Coast","Contractor",6,"Residential",16,"NCA8",1,1,1,2,2,2,2,2,1,2,2,1,4,3,4,5,1,1,1,1,2,3,3,2
+"R068","Nyanza","Contractor",4,"Residential",14,"NCA8",4,5,3,3,3,4,4,3,3,2,4,2,1,2,2,3,3,1,3,3,2,3,3,4
+"R069","Nyanza","Contractor",11,"Institutional",8,"NCA7",4,4,3,5,3,2,2,3,3,3,3,1,4,3,3,2,4,4,5,3,5,2,3,2
+"R070","Nairobi","Site Supervisor",17,"Residential",18,"NCA1",1,1,2,1,4,4,4,5,5,5,4,4,3,4,4,5,5,5,5,4,3,3,3,3
+"R071","Rift Valley","Contractor",8,"Commercial",23,"NCA2",4,4,4,NA,4,3,4,4,3,3,3,3,3,2,2,3,2,4,3,2,4,3,5,4
+"R072","Eastern","Architect",5,"Residential",5,"NCA8",2,1,3,1,2,3,2,2,2,3,1,1,2,3,3,3,2,2,3,3,3,3,2,3
+"R073","Central","Quantity Surveyor",4,"Residential",7,"NCA8",4,4,3,2,4,1,3,3,3,3,1,1,2,2,2,2,2,2,3,3,2,2,2,1
+"R074","Nairobi","Site Supervisor",12,"Institutional",28,"NCA5",2,3,4,2,4,2,2,4,3,3,3,3,3,3,5,3,2,3,3,3,2,2,3,1
+"R075","Rift Valley","Site Supervisor",8,"Residential",11,"NCA8",3,3,2,4,2,4,2,3,3,3,2,3,2,4,2,2,3,3,2,2,2,2,1,2
+"R076","Nairobi","Contractor",3,"Residential",2,"NCA4",4,4,2,3,3,4,3,3,2,3,1,2,3,1,3,2,3,4,3,3,2,3,3,3
+"R077","Coast","Architect",21,"Commercial",13,"NCA6",4,4,3,4,2,1,4,3,4,3,4,3,3,5,3,4,2,3,3,2,4,5,4,4
+"R078","Nyanza","Contractor",9,"Commercial",13,"NCA1",4,4,3,3,4,3,3,5,4,4,3,4,4,3,2,3,3,3,3,3,3,3,4,3
+"R079","Eastern","Contractor",24,"Institutional",9,"NCA3",2,2,3,2,2,1,1,1,2,3,2,3,2,2,1,4,2,2,2,3,1,2,3,2
+"R080","Eastern","Contractor",26,"Commercial",7,"NCA4",3,3,3,2,4,2,2,4,3,3,3,5,5,3,4,5,3,4,3,4,3,2,4,NA
+"R081","Nairobi","Contractor",5,"Residential",6,"NCA2",3,4,3,NA,3,2,2,4,4,2,3,2,4,4,2,5,3,4,3,4,3,3,4,2
+"R082","Nyanza","Engineer",12,"Commercial",1,"NCA1",5,5,4,3,3,3,3,2,3,4,5,4,5,5,5,5,2,4,4,4,5,5,4,5
+"R083","Western","Engineer",12,"Institutional",17,"NCA5",4,3,4,5,4,4,4,5,4,4,4,4,3,3,2,3,2,3,2,3,4,5,4,4
+"R084","Nairobi","Contractor",22,"Institutional",31,"NCA3",1,2,1,1,2,3,2,3,3,2,4,2,3,3,3,3,2,2,2,4,3,NA,1,2
+"R085","Western","Contractor",12,"Commercial",11,"NCA4",3,4,5,3,5,5,4,5,3,4,3,4,4,5,5,4,3,4,5,4,3,4,3,5
+"R086","Nairobi","Engineer",6,"Residential",6,"NCA8",5,5,3,3,3,3,3,4,3,3,3,2,4,1,2,4,1,1,1,1,4,4,2,3
+"R087","Coast","Site Supervisor",6,"Commercial",11,"NCA4",3,3,3,3,1,1,2,1,2,1,1,1,1,1,2,2,2,2,3,3,1,2,1,2
+"R088","Nyanza","Site Supervisor",9,"Residential",30,"NCA3",2,3,1,3,4,5,4,4,4,4,5,3,3,4,4,2,2,2,2,3,4,4,4,3
+"R089","Eastern","Contractor",8,"Residential",9,"NCA1",2,4,2,2,1,3,3,3,5,4,5,5,3,2,3,2,5,4,4,4,2,4,NA,4
+"R090","Rift Valley","Contractor",14,"Residential",17,"NCA5",4,4,4,3,2,2,4,3,5,5,5,5,5,4,4,5,5,3,4,3,3,2,3,3
+"R091","Nairobi","Engineer",11,"Institutional",9,"NCA8",2,1,2,1,3,3,2,4,2,2,3,2,1,3,2,2,3,3,2,2,3,1,1,2
+"R092","Nairobi","Contractor",19,"Institutional",11,"NCA8",3,3,3,2,NA,3,4,3,4,4,4,3,5,5,5,5,2,2,1,2,3,NA,5,4
+"R093","Nyanza","Engineer",19,"Residential",16,"NCA1",2,NA,3,1,2,1,3,1,1,1,2,2,1,1,2,1,5,3,2,3,3,2,2,2
+"R094","Nairobi","Architect",8,"Commercial",9,"NCA3",4,4,4,4,5,5,4,4,5,4,5,5,4,5,4,4,3,5,3,4,5,3,3,4
+"R095","Nairobi","Quantity Surveyor",3,"Residential",14,"NCA1",4,4,2,3,3,1,2,4,5,5,5,5,4,3,4,3,3,4,3,4,5,4,5,5
+"R096","Nyanza","Contractor",20,"Residential",17,"NCA4",2,1,1,1,3,2,2,1,2,3,3,3,3,4,5,4,3,1,2,2,1,2,3,4
+"R097","Rift Valley","Contractor",17,"Commercial",4,"NCA6",4,2,3,2,2,2,1,NA,3,4,4,5,4,5,5,5,2,3,2,3,4,NA,4,4
+"R098","Eastern","Engineer",2,"Institutional",3,"NCA5",2,NA,1,1,2,2,4,1,2,4,3,3,3,5,5,5,2,3,4,5,2,3,3,3
+"R099","Nairobi","Contractor",6,"Residential",15,"NCA5",1,2,3,3,4,4,2,2,4,2,2,3,3,2,3,3,3,3,2,3,2,4,2,2
+"R100","Western","Engineer",10,"Residential",3,"NCA4",4,4,3,4,1,1,1,2,2,3,2,2,3,3,3,5,4,5,4,2,3,2,3,2
+"R101","Rift Valley","Engineer",10,"Residential",1,"NCA3",4,5,5,5,3,4,3,2,2,3,2,2,2,1,4,2,4,3,4,3,2,2,4,3
+"R102","Central","Contractor",17,"Institutional",7,"NCA7",4,4,5,3,2,2,2,1,4,4,2,4,4,2,1,2,4,3,3,2,4,5,3,3
+"R103","Nairobi","Contractor",18,"Institutional",9,"NCA7",2,4,4,5,2,2,3,3,3,1,3,3,5,4,4,5,3,2,2,3,2,4,2,2
+"R104","Rift Valley","Contractor",1,"Residential",6,"NCA8",4,3,3,2,2,1,2,1,4,1,3,2,2,3,2,1,3,4,2,5,2,2,1,3
+"R105","Coast","Architect",15,"Commercial",5,"NCA4",2,3,1,1,3,2,2,1,4,2,3,1,2,2,4,3,2,2,2,1,1,2,1,1
+"R106","Central","Engineer",8,"Institutional",1,"NCA3",1,4,3,2,5,4,4,5,4,4,5,3,3,1,4,4,4,3,3,3,5,5,3,4
+"R107","Nairobi","Site Supervisor",15,"Residential",2,"NCA7",2,3,2,4,2,2,1,2,2,2,4,4,3,4,4,2,4,4,3,3,3,2,3,3
+"R108","Central","Contractor",10,"Commercial",8,"NCA5",3,5,4,4,3,5,5,4,5,5,4,4,5,3,3,3,4,4,4,4,4,5,4,5
+"R109","Nairobi","Contractor",15,"Commercial",7,"NCA8",3,3,3,3,4,4,3,4,2,2,3,3,3,3,2,1,2,1,1,1,1,2,3,2
+"R110","Nyanza","Contractor",14,"Residential",35,"NCA8",1,3,1,4,4,4,2,4,3,3,3,5,3,3,1,4,2,2,3,3,3,3,3,2
+"R111","Coast","Quantity Surveyor",11,"Institutional",1,"NCA4",1,3,2,3,1,2,1,3,5,3,5,4,2,2,4,3,4,5,5,5,3,2,4,3
+"R112","Western","Engineer",8,"Commercial",27,"NCA5",4,3,4,4,2,4,2,1,4,5,5,4,5,3,4,2,1,2,1,1,3,2,3,3
+"R113","Rift Valley","Contractor",13,"Institutional",20,"NCA5",2,2,2,2,3,1,3,3,1,2,2,1,3,5,2,5,1,1,3,1,1,2,1,2
+"R114","Central","Contractor",4,"Institutional",16,"NCA3",2,3,2,4,4,3,3,3,NA,4,4,3,4,4,2,1,3,NA,4,2,3,4,4,4
+"R115","Nyanza","Contractor",5,"Institutional",42,"NCA5",3,2,3,4,2,3,3,1,2,3,3,2,2,4,2,1,4,4,5,4,1,2,1,2
+"R116","Coast","Architect",9,"Residential",3,"NCA1",1,1,1,2,4,3,5,4,1,1,2,2,2,2,3,4,3,2,1,3,3,2,3,3
+"R117","Eastern","Engineer",14,"Residential",4,"NCA1",5,5,4,5,3,4,3,4,4,3,4,4,5,3,3,3,3,2,2,3,5,5,5,5
+"R118","Nyanza","Contractor",12,"Residential",5,"NCA6",4,2,4,4,1,2,3,2,2,3,3,3,1,2,1,2,4,3,2,3,2,2,1,2
+"R119","Coast","Contractor",1,"Residential",5,"NCA3",4,2,3,2,1,2,1,1,3,3,2,3,4,3,4,2,4,3,3,3,3,2,3,2
+"R120","Western","Contractor",4,"Residential",7,"NCA8",2,4,4,4,4,4,3,4,3,4,4,5,4,4,4,5,2,5,2,3,5,4,5,2
+"R121","Rift Valley","Engineer",17,"Commercial",11,"NCA4",3,3,3,2,2,3,2,1,4,5,4,3,3,3,2,2,1,2,2,2,4,3,2,3
+"R122","Nyanza","Architect",19,"Residential",11,"NCA4",3,2,2,1,3,4,3,3,2,3,2,2,4,3,4,5,4,4,4,4,1,1,2,2
+"R123","Coast","Architect",1,"Commercial",27,"NCA3",2,2,2,2,3,2,5,2,3,4,3,3,3,3,3,2,3,3,4,3,3,1,2,1
+"R124","Western","Contractor",11,"Residential",7,"NCA5",3,4,3,3,1,3,2,2,1,2,2,2,2,5,2,2,4,4,3,3,3,1,3,2
+"R125","Nairobi","Engineer",5,"Commercial",15,"NCA2",3,3,3,3,4,4,1,3,3,2,2,1,2,1,2,2,3,3,2,4,3,NA,3,4
+"R126","Rift Valley","Contractor",16,"Commercial",7,"NCA4",4,3,3,4,5,4,5,3,2,4,2,4,3,3,4,2,4,3,2,2,4,2,4,4
+"R127","Central","Quantity Surveyor",12,"Residential",7,"NCA8",3,2,2,4,4,2,3,4,3,2,2,3,2,2,1,2,2,4,2,3,2,3,3,3
+"R128","Nairobi","Site Supervisor",19,"Commercial",1,"NCA2",4,1,1,3,4,3,2,3,3,3,3,3,1,1,2,3,3,1,2,2,1,4,2,2
+"R129","Nairobi","Engineer",11,"Commercial",4,"NCA8",3,2,2,1,3,1,2,2,2,1,3,2,1,2,3,4,1,1,1,NA,2,1,2,2
+"R130","Nairobi","Engineer",1,"Residential",18,"NCA8",3,4,5,5,3,4,4,2,2,1,2,3,4,3,4,2,4,3,4,3,3,3,3,2
+"R131","Western","Contractor",10,"Institutional",5,"NCA1",1,3,2,1,4,3,4,4,4,4,4,5,2,5,3,2,5,5,3,4,4,3,4,4
+"R132","Central","Architect",11,"Residential",9,"NCA8",4,2,3,3,4,5,4,4,2,2,3,3,4,5,4,3,1,2,2,1,3,2,4,4
+"R133","Eastern","Contractor",12,"Residential",13,"NCA3",4,3,2,2,3,4,4,2,1,3,3,2,4,5,3,4,3,1,2,3,2,1,2,2
+"R134","Central","Contractor",6,"Commercial",5,"NCA5",4,3,4,3,2,4,3,3,3,3,4,3,1,3,3,3,3,1,2,1,4,4,4,4
+"R135","Nyanza","Architect",11,"Residential",1,"NCA4",5,5,4,5,3,4,4,3,3,5,4,5,4,3,2,4,4,4,4,5,5,5,4,4
+"R136","Western","Contractor",13,"Commercial",12,"NCA4",2,2,2,3,4,2,3,4,4,2,5,3,2,4,3,4,3,5,3,4,3,3,3,3
+"R137","Rift Valley","Engineer",15,"Commercial",38,"NCA6",2,2,1,2,1,2,1,1,2,3,3,4,2,3,2,2,5,NA,3,3,1,2,1,1
+"R138","Nairobi","Architect",13,"Commercial",3,"NCA3",3,4,3,4,5,3,5,4,5,5,5,5,4,2,5,4,5,4,4,4,5,5,4,4
+"R139","Western","Quantity Surveyor",14,"Commercial",6,"NCA5",4,3,3,2,3,3,3,3,2,2,2,3,4,1,1,2,2,2,3,2,2,3,4,2
+"R140","Rift Valley","Engineer",7,"Residential",3,"NCA5",3,3,3,4,4,4,3,4,1,1,1,1,5,3,4,2,4,4,4,3,4,3,2,3
+"R141","Nairobi","Site Supervisor",4,"Residential",3,"NCA3",3,3,2,4,5,4,5,4,2,3,4,3,3,3,4,3,4,2,3,4,3,4,3,2
+"R142","Nairobi","Architect",9,"Institutional",42,"NCA8",4,3,1,2,4,5,4,5,3,2,4,4,4,4,3,4,3,4,3,3,4,4,4,3
+"R143","Nairobi","Quantity Surveyor",3,"Residential",17,"NCA7",4,1,2,2,3,5,2,2,4,2,4,3,3,4,1,1,4,4,5,4,1,2,1,2
+"R144","Central","Architect",6,"Commercial",19,"NCA8",4,4,5,4,3,4,3,1,1,1,1,2,1,1,2,1,5,3,3,3,2,4,2,4
+"R145","Rift Valley","Architect",8,"Commercial",3,"NCA4",3,3,5,5,2,2,3,2,1,2,1,1,4,3,4,4,3,2,3,3,2,1,2,3
+"R146","Rift Valley","Contractor",7,"Residential",2,"NCA7",4,4,4,4,4,3,4,4,4,3,2,3,3,4,5,3,5,5,4,5,4,4,4,4
+"R147","Nyanza","Contractor",18,"Residential",12,"NCA6",3,5,4,3,3,3,3,2,4,3,4,3,2,3,2,3,4,5,5,5,3,3,4,3
+"R148","Rift Valley","Architect",10,"Institutional",8,"NCA6",4,4,2,3,4,5,2,4,1,1,3,3,1,1,1,2,1,2,4,3,2,2,2,3
+"R149","Central","Engineer",12,"Commercial",13,"NCA5",4,4,4,3,4,4,4,2,2,2,3,2,2,3,3,3,2,2,3,3,2,2,2,3
+"R150","Nairobi","Engineer",7,"Residential",25,"NCA2",4,3,5,4,1,2,3,1,2,1,1,3,1,3,1,1,3,4,3,3,2,3,1,2
+"R151","Eastern","Contractor",15,"Residential",4,"NCA8",1,2,1,1,2,3,2,1,1,2,1,2,5,5,5,4,1,2,1,1,3,4,3,4
+"R152","Rift Valley","Site Supervisor",11,"Residential",2,"NCA2",2,3,2,3,2,2,2,3,3,5,2,4,2,4,2,2,2,3,4,4,3,5,1,3
+"R153","Western","Engineer",8,"Residential",4,"NCA5",4,5,5,5,5,5,5,4,3,4,3,3,3,3,4,4,3,4,3,4,5,5,5,5
+"R154","Rift Valley","Contractor",2,"Commercial",10,"NCA1",3,3,5,3,2,2,3,3,2,2,2,3,5,3,4,3,2,2,4,2,4,5,4,5
+"R155","Eastern","Engineer",18,"Commercial",27,"NCA3",3,1,2,2,3,4,3,2,4,3,3,3,3,4,3,3,2,3,3,1,3,3,3,4
+"R156","Nairobi","Engineer",12,"Institutional",38,"NCA3",1,1,1,1,3,4,3,3,4,4,2,4,2,4,2,4,4,5,4,4,2,2,3,4
+"R157","Rift Valley","Contractor",9,"Commercial",15,"NCA1",3,4,3,4,3,2,3,3,1,2,1,1,2,2,1,3,2,2,2,3,2,2,1,1
+"R158","Rift Valley","Contractor",16,"Residential",25,"NCA2",3,4,2,2,3,2,3,3,2,3,3,1,2,1,1,3,3,3,3,4,1,2,2,1
+"R159","Rift Valley","Contractor",14,"Residential",1,"NCA4",4,2,3,2,3,3,3,5,2,1,1,2,3,2,2,4,3,4,4,4,5,3,3,5
+"R160","Nyanza","Architect",20,"Residential",6,"NCA4",3,3,3,2,1,3,4,2,3,2,3,3,3,3,4,3,4,3,4,4,3,4,5,4
+"R161","Central","Engineer",7,"Commercial",3,"NCA1",3,4,4,5,2,4,2,4,3,5,4,3,4,3,4,1,2,3,3,4,3,2,3,3
+"R162","Rift Valley","Engineer",12,"Institutional",10,"NCA3",3,2,1,4,4,2,5,5,2,3,3,1,5,5,4,5,3,2,3,2,3,1,3,2
+"R163","Rift Valley","Engineer",9,"Institutional",17,"NCA3",3,3,2,3,2,1,1,1,2,2,2,1,3,3,2,2,2,4,5,5,3,2,3,1
+"R164","Western","Contractor",7,"Commercial",1,"NCA3",NA,5,4,4,2,3,3,1,4,4,2,1,5,2,3,3,3,4,4,4,2,3,2,3
+"R165","Coast","Architect",1,"Commercial",15,"NCA5",2,2,2,3,3,3,4,2,2,3,4,2,3,2,4,2,4,4,5,3,4,4,4,3
+"R166","Central","Site Supervisor",4,"Residential",27,"NCA3",3,2,2,3,2,3,4,3,3,3,2,3,2,4,4,3,5,4,4,5,1,2,2,2
+"R167","Eastern","Contractor",12,"Residential",14,"NCA8",4,2,3,4,4,4,3,3,3,3,3,1,4,4,4,3,3,2,4,3,1,3,1,2
+"R168","Nyanza","Contractor",10,"Residential",11,"NCA3",3,1,2,1,2,3,2,3,1,1,4,1,3,2,3,2,2,3,1,1,3,2,1,2
+"R169","Rift Valley","Contractor",10,"Residential",30,"NCA4",5,4,5,4,5,4,5,5,5,4,3,4,4,3,2,2,4,4,4,5,5,5,4,4
+"R170","Nyanza","Architect",21,"Institutional",2,"NCA7",5,5,4,4,5,5,5,5,4,2,3,4,5,3,4,4,5,5,5,5,5,5,4,5
+"R171","Coast","Architect",1,"Institutional",5,"NCA3",3,2,NA,2,3,3,2,2,4,2,4,4,3,3,4,2,4,4,NA,5,2,3,3,3
+"R172","Nairobi","Engineer",13,"Residential",3,"NCA5",5,5,4,4,2,3,1,3,3,4,4,4,3,4,3,3,4,5,5,5,4,3,2,4
+"R173","Nairobi","Site Supervisor",5,"Residential",11,"NCA5",4,3,2,2,2,2,1,1,2,3,2,2,3,3,3,3,1,1,2,2,4,2,3,2
+"R174","Central","Engineer",14,"Commercial",21,"NCA4",4,2,2,4,5,3,3,2,2,3,3,3,4,1,2,2,4,1,2,3,4,3,2,4
+"R175","Central","Site Supervisor",16,"Residential",45,"NCA2",4,2,4,2,2,3,4,3,1,2,2,1,5,5,4,5,5,4,4,4,1,1,3,2
+"R176","Rift Valley","Architect",1,"Residential",8,"NCA1",3,3,4,3,3,4,2,3,1,2,1,4,2,1,1,1,2,3,2,3,3,3,4,5
+"R177","Nairobi","Architect",18,"Residential",29,"NCA4",4,4,4,4,3,2,4,2,3,4,4,4,2,1,2,4,3,2,3,2,4,4,4,3
+"R178","Nairobi","Contractor",11,"Residential",1,"NCA5",3,4,3,3,4,4,4,5,4,2,4,2,4,5,5,5,4,4,5,4,4,4,5,5
+"R179","Coast","Contractor",8,"Commercial",3,"NCA2",3,4,5,4,3,4,4,5,2,1,3,1,1,1,1,1,3,4,4,5,2,2,3,2
+"R180","Nairobi","Quantity Surveyor",18,"Residential",15,"NCA1",4,3,4,3,2,4,5,3,3,2,3,3,5,2,2,4,4,4,3,4,2,2,2,3
+"R181","Nyanza","Site Supervisor",8,"Residential",9,"NCA1",3,4,4,4,1,2,1,1,3,5,4,2,3,3,2,5,3,4,2,3,4,3,3,3
+"R182","Central","Contractor",8,"Residential",7,"NCA3",2,2,1,5,5,5,4,4,3,3,2,3,4,4,3,3,4,2,5,4,3,5,3,4
+"R183","Nairobi","Engineer",13,"Commercial",6,"NCA4",NA,3,5,5,4,4,4,5,2,4,3,2,2,2,2,2,4,5,4,4,1,2,2,2
+"R184","Central","Architect",10,"Commercial",5,"NCA6",3,3,3,3,NA,3,4,2,3,2,3,3,2,3,2,2,3,2,3,2,3,4,3,3
+"R185","Rift Valley","Contractor",7,"Residential",6,"NCA1",4,3,2,4,2,3,2,1,3,3,3,3,4,4,4,5,2,4,2,2,2,1,3,3
+"R186","Central","Quantity Surveyor",5,"Residential",1,"NCA7",3,4,5,2,2,4,2,1,3,2,3,2,4,3,3,3,3,3,4,4,4,4,4,4
+"R187","Rift Valley","Site Supervisor",25,"Residential",1,"NCA2",4,5,3,4,3,3,3,3,2,1,NA,3,4,2,2,2,3,4,3,2,4,4,5,5
+"R188","Eastern","Engineer",12,"Institutional",13,"NCA3",3,2,3,4,1,3,1,3,NA,4,3,4,3,2,2,4,1,1,2,1,2,3,4,2
+"R189","Coast","Contractor",6,"Institutional",11,"NCA6",2,2,2,3,3,3,3,4,5,5,5,5,5,5,3,4,4,4,4,5,3,3,4,4
+"R190","Western","Contractor",6,"Institutional",15,"NCA1",4,4,3,3,4,1,3,2,3,3,3,2,3,3,4,3,4,3,3,4,2,2,2,4
+"R191","Coast","Architect",13,"Institutional",1,"NCA7",3,4,3,3,2,2,1,3,1,2,2,3,3,4,3,4,2,3,3,3,3,4,4,4
+"R192","Rift Valley","Contractor",18,"Residential",7,"NCA3",3,2,2,2,5,4,4,4,3,3,2,2,2,2,2,1,1,1,1,1,4,5,4,3
+"R193","Nairobi","Engineer",12,"Residential",7,"NCA7",2,4,3,3,NA,1,2,3,3,3,4,3,3,4,4,2,2,2,2,2,3,3,3,3
+"R194","Coast","Site Supervisor",21,"Commercial",8,"NCA7",3,5,4,5,4,4,4,5,2,2,3,4,5,5,5,NA,5,4,5,4,4,4,4,4
+"R195","Nairobi","Site Supervisor",19,"Institutional",27,"NCA6",3,4,5,5,3,2,4,3,2,2,3,4,5,2,3,4,4,2,4,4,3,4,2,3
+"R196","Eastern","Engineer",8,"Institutional",2,"NCA3",4,2,3,3,3,3,3,2,3,2,4,3,3,4,4,4,4,5,5,4,4,4,4,3
+"R197","Eastern","Contractor",11,"Residential",1,"NCA2",5,5,4,2,5,5,5,4,5,4,4,5,3,3,4,4,5,5,5,5,5,5,5,4
+"R198","Rift Valley","Contractor",5,"Residential",20,"NCA8",5,4,4,4,5,4,5,4,2,1,3,3,5,4,5,5,5,3,4,4,4,3,4,4
+"R199","Central","Quantity Surveyor",10,"Residential",1,"NCA3",5,4,5,5,4,3,4,3,5,4,5,4,2,3,3,3,4,2,5,4,5,4,4,4
+"R200","Nyanza","Architect",5,"Residential",5,"NCA1",3,3,1,2,3,4,3,4,4,2,3,3,2,3,2,4,3,2,3,2,2,1,1,2
+"R201","Coast","Engineer",12,"Institutional",3,"NCA1",3,2,2,4,4,4,4,3,2,2,1,1,3,2,1,3,4,4,4,4,3,4,2,3
+"R202","Central","Engineer",18,"Commercial",12,"NCA4",5,4,3,4,3,2,2,2,4,4,3,4,3,2,3,2,4,2,4,4,2,3,3,3
+"R203","Rift Valley","Engineer",20,"Commercial",11,"NCA8",3,1,2,2,2,4,3,3,2,2,5,5,3,3,4,3,2,3,3,2,3,3,3,3
+"R204","Coast","Contractor",18,"Residential",17,"NCA1",2,3,2,5,2,4,3,3,3,3,3,1,4,4,4,5,3,4,3,2,5,5,4,4
+"R205","Nairobi","Architect",15,"Residential",11,"NCA2",3,2,5,5,3,4,4,3,3,3,2,5,5,5,5,4,4,4,4,3,3,3,2,1
+"R206","Nairobi","Architect",7,"Commercial",4,"NCA5",2,2,2,3,4,5,4,4,4,NA,4,3,3,3,1,4,3,4,4,4,4,3,4,3
+"R207","Nairobi","Engineer",15,"Institutional",19,"NCA4",3,2,3,1,2,3,3,3,3,3,1,4,2,1,2,4,4,3,4,4,4,4,3,3
+"R208","Nairobi","Contractor",10,"Residential",18,"NCA6",3,2,3,3,2,4,2,1,2,1,1,1,1,2,2,3,3,3,4,3,3,2,3,2
+"R209","Central","Architect",13,"Commercial",18,"NCA2",4,4,4,5,2,3,4,2,3,2,1,3,3,4,3,4,2,3,1,2,3,3,4,3
+"R210","Nairobi","Architect",7,"Institutional",2,"NCA5",4,4,3,3,3,3,3,3,2,2,2,2,4,4,4,4,3,3,2,3,4,3,4,3
+"R211","Coast","Engineer",13,"Institutional",2,"NCA1",3,3,3,2,1,3,3,1,2,4,3,4,2,3,2,1,2,2,1,2,2,1,1,1
+"R212","Nairobi","Site Supervisor",1,"Residential",14,"NCA8",3,3,4,2,2,2,2,2,2,4,5,3,4,3,1,2,2,4,2,3,3,3,4,3
+"R213","Western","Architect",14,"Residential",14,"NCA4",3,3,3,3,2,4,2,1,3,2,2,1,3,2,3,2,4,4,3,2,1,2,1,1
+"R214","Central","Contractor",7,"Residential",3,"NCA4",2,1,2,1,2,2,3,1,2,3,2,3,3,3,1,1,2,2,3,2,2,2,2,2
+"R215","Eastern","Contractor",23,"Institutional",12,"NCA6",5,NA,4,4,3,2,2,5,5,4,5,5,3,4,3,4,2,1,3,1,4,3,4,2
+"R216","Central","Engineer",16,"Residential",6,"NCA8",4,1,4,5,4,5,4,3,3,3,3,3,4,4,4,5,3,3,4,3,2,2,3,2
+"R217","Nairobi","Engineer",9,"Residential",10,"NCA1",2,3,4,2,2,2,2,2,3,5,4,4,4,3,3,4,1,1,1,1,2,4,3,3
+"R218","Nairobi","Site Supervisor",9,"Institutional",4,"NCA5",4,3,4,4,NA,5,3,4,3,4,2,3,3,2,4,1,4,2,3,3,5,3,2,3
+"R219","Central","Contractor",24,"Residential",32,"NCA1",4,3,3,3,3,2,3,5,4,3,3,3,4,4,3,5,3,5,5,4,3,2,3,2
+"R220","Nyanza","Contractor",12,"Residential",15,"NCA4",5,4,2,4,5,5,4,4,3,5,4,5,4,4,4,5,4,4,4,4,5,5,5,5
+"R221","Nyanza","Contractor",13,"Residential",3,"NCA2",3,4,2,2,2,3,2,1,2,3,2,3,3,1,3,2,3,4,4,3,3,3,1,3
+"R222","Nairobi","Contractor",14,"Commercial",10,"NCA3",5,4,4,5,2,2,3,3,3,3,2,3,4,4,3,5,5,5,5,4,4,4,5,4
+"R223","Coast","Engineer",1,"Residential",2,"NCA7",3,4,4,4,2,4,3,2,3,2,3,2,4,4,3,3,3,3,3,3,4,3,3,3
+"R224","Central","Architect",14,"Residential",5,"NCA8",5,4,2,2,3,3,3,3,3,1,1,2,2,2,2,2,4,4,3,5,2,5,1,2
+"R225","Coast","Site Supervisor",16,"Residential",11,"NCA6",4,2,3,2,3,2,3,3,1,1,2,2,2,3,3,4,3,2,3,2,4,4,4,4
+"R226","Eastern","Quantity Surveyor",19,"Residential",15,"NCA5",3,4,4,3,1,3,1,2,3,4,3,4,2,4,4,4,2,2,2,3,2,2,1,2
+"R227","Rift Valley","Site Supervisor",22,"Institutional",2,"NCA2",3,2,3,3,1,2,3,3,2,3,2,4,1,1,2,1,3,2,2,3,2,3,2,2
+"R228","Eastern","Contractor",7,"Residential",4,"NCA7",3,2,4,3,5,4,5,4,4,3,4,4,2,3,4,3,4,3,3,5,3,4,4,5
+"R229","Coast","Engineer",15,"Residential",10,"NCA4",3,3,3,3,2,2,2,2,2,3,3,4,3,3,4,3,3,3,3,4,5,4,4,5
+"R230","Nairobi","Contractor",22,"Residential",20,"NCA4",3,5,5,4,1,3,1,1,4,4,4,4,4,4,5,4,2,NA,3,3,5,5,4,4
+"R231","Rift Valley","Site Supervisor",5,"Residential",8,"NCA2",4,5,4,5,5,3,4,4,2,2,3,2,3,3,4,3,4,3,3,4,4,2,4,2
+"R232","Nyanza","Contractor",4,"Institutional",3,"NCA2",3,3,3,3,3,3,2,3,3,2,5,3,5,5,5,4,2,2,4,3,3,2,3,3
+"R233","Nairobi","Site Supervisor",10,"Commercial",2,"NCA3",4,5,3,2,2,1,3,2,4,4,3,5,2,4,2,3,4,5,5,5,3,3,3,3
+"R234","Western","Contractor",13,"Residential",11,"NCA2",3,2,3,3,2,3,1,2,4,4,2,5,3,3,3,2,5,5,5,3,2,2,3,3
+"R235","Nairobi","Engineer",1,"Institutional",15,"NCA4",4,2,2,2,4,5,5,5,4,4,4,3,3,2,2,3,2,2,2,3,3,3,3,2
+"R236","Nairobi","Contractor",11,"Residential",8,"NCA3",3,2,4,3,4,4,4,5,5,4,4,4,2,1,3,3,2,3,3,2,4,3,4,NA
+"R237","Nyanza","Architect",7,"Institutional",14,"NCA5",3,3,4,4,2,2,2,1,3,3,3,5,3,3,2,4,1,2,2,2,4,2,3,3
+"R238","Nyanza","Engineer",16,"Residential",1,"NCA1",2,3,2,2,3,2,2,3,3,3,3,3,5,3,4,2,2,NA,2,1,4,4,4,4
+"R239","Nyanza","Site Supervisor",3,"Commercial",7,"NCA4",2,2,3,3,3,2,2,3,2,4,4,3,4,5,5,3,3,3,4,4,5,5,4,5
+"R240","Coast","Contractor",17,"Commercial",24,"NCA1",3,1,1,3,4,5,4,1,2,3,1,1,2,2,1,2,3,3,3,4,2,1,3,3
+"R241","Eastern","Contractor",18,"Commercial",25,"NCA6",3,3,3,2,3,2,5,2,3,4,5,5,5,5,5,5,3,5,4,4,4,4,3,5
+"R242","Western","Site Supervisor",9,"Institutional",11,"NCA5",4,4,5,3,3,3,2,3,2,4,3,2,3,3,4,3,4,2,2,2,1,2,1,2
+"R243","Nairobi","Engineer",15,"Commercial",27,"NCA5",5,5,4,5,3,3,4,5,4,5,4,3,5,4,5,5,5,4,4,3,2,3,2,2
+"R244","Coast","Contractor",14,"Commercial",5,"NCA7",3,5,4,5,4,3,5,2,5,3,3,3,3,3,2,3,1,3,2,2,4,4,4,3
+"R245","Nyanza","Architect",11,"Residential",5,"NCA2",3,2,4,2,2,1,2,2,2,2,2,4,1,3,3,2,2,1,1,2,1,1,1,1
+"R246","Central","Site Supervisor",3,"Residential",15,"NCA5",5,4,5,5,4,4,4,3,5,5,5,5,4,3,4,4,5,5,5,5,4,4,5,4
+"R247","Western","Engineer",18,"Residential",3,"NCA1",3,3,2,4,1,3,3,2,2,2,3,2,3,4,3,4,4,4,2,3,2,2,2,3
+"R248","Eastern","Quantity Surveyor",12,"Residential",12,"NCA8",2,2,3,4,4,5,5,5,3,3,4,3,2,3,2,4,3,2,3,3,2,2,3,3
+"R249","Rift Valley","Contractor",14,"Commercial",42,"NCA7",1,3,1,1,3,4,2,2,4,4,3,3,4,4,5,4,4,5,5,4,3,4,2,3
+"R250","Coast","Site Supervisor",16,"Residential",13,"NCA4",2,4,4,3,3,2,2,3,2,4,3,2,4,4,3,4,2,1,2,2,1,2,2,2
+"R251","Nyanza","Engineer",2,"Residential",10,"NCA8",4,4,5,5,5,4,3,3,2,2,2,2,3,5,4,4,3,4,4,4,4,4,3,5
+"R252","Western","Contractor",10,"Residential",20,"NCA2",3,5,3,5,4,4,4,4,4,3,2,4,4,5,5,4,3,4,3,5,5,3,4,4
+"R253","Rift Valley","Architect",12,"Institutional",3,"NCA4",4,4,3,5,3,2,2,3,4,2,NA,3,4,2,4,2,3,4,3,3,5,4,4,5
+"R254","Nairobi","Contractor",4,"Residential",1,"NCA3",3,3,4,4,2,4,3,2,3,4,3,1,3,3,1,3,3,3,3,3,3,2,2,1
+"R255","Central","Quantity Surveyor",10,"Residential",24,"NCA3",3,3,4,3,2,4,3,4,2,1,1,3,3,4,4,2,2,2,3,2,2,2,2,4
+"R256","Eastern","Architect",1,"Commercial",5,"NCA5",1,3,2,NA,3,1,2,4,2,1,1,2,2,4,1,1,2,1,3,2,2,2,2,1
+"R257","Eastern","Contractor",11,"Residential",34,"NCA6",2,2,4,3,4,3,3,3,2,3,3,3,3,5,4,4,5,3,3,3,2,4,2,3
+"R258","Western","Quantity Surveyor",21,"Residential",8,"NCA3",2,3,2,2,3,4,3,4,2,2,2,2,2,2,1,3,5,4,3,5,1,1,2,3
+"R259","Coast","Contractor",10,"Residential",13,"NCA3",4,2,5,4,3,4,4,4,2,4,3,4,2,4,2,5,4,4,2,3,4,4,5,3
+"R260","Eastern","Site Supervisor",7,"Residential",3,"NCA3",2,3,2,1,1,2,1,2,1,1,1,2,3,1,3,2,4,4,5,4,1,2,1,1
+"R261","Central","Site Supervisor",11,"Institutional",22,"NCA2",1,3,3,4,4,3,2,4,3,3,4,3,3,4,3,4,3,3,2,4,4,5,4,4
+"R262","Rift Valley","Quantity Surveyor",9,"Commercial",3,"NCA1",2,3,2,4,3,2,3,3,3,3,4,4,2,4,3,4,3,3,1,2,2,4,4,4
+"R263","Central","Quantity Surveyor",22,"Residential",3,"NCA4",3,4,3,4,3,1,5,3,3,2,3,3,NA,5,4,5,3,1,3,2,3,3,1,2
+"R264","Eastern","Architect",1,"Commercial",2,"NCA7",2,3,2,2,5,5,5,3,4,3,3,3,4,5,5,5,4,4,4,4,5,5,5,5
+"R265","Coast","Architect",13,"Commercial",9,"NCA4",1,1,1,1,3,3,3,3,2,2,2,NA,1,1,1,1,1,1,1,1,2,1,1,1
+"R266","Nairobi","Site Supervisor",1,"Commercial",7,"NCA7",4,3,5,4,NA,3,4,3,4,4,5,2,4,4,3,4,5,5,5,4,3,5,3,5
+"R267","Nairobi","Site Supervisor",16,"Commercial",18,"NCA6",3,NA,4,3,5,5,3,5,5,5,5,5,5,4,5,5,3,4,2,3,5,4,5,5
+"R268","Nyanza","Architect",15,"Commercial",4,"NCA3",5,5,5,4,4,3,NA,5,3,5,4,3,4,5,5,4,5,5,5,3,5,4,5,4
+"R269","Rift Valley","Contractor",15,"Residential",9,"NCA7",4,4,3,3,2,4,2,1,3,4,4,3,3,3,5,3,2,2,2,2,4,4,4,3
+"R270","Eastern","Contractor",19,"Residential",2,"NCA3",3,4,4,3,2,2,2,5,1,2,3,1,4,1,3,3,5,3,4,4,4,3,4,5
+"R271","Central","Contractor",8,"Commercial",3,"NCA4",4,4,3,3,3,4,3,3,5,4,4,3,3,2,5,3,3,5,5,3,4,5,2,4
+"R272","Eastern","Site Supervisor",1,"Commercial",1,"NCA4",3,3,4,3,3,1,2,4,2,4,4,2,3,2,1,4,2,2,2,2,4,5,2,4
+"R273","Nairobi","Contractor",1,"Institutional",7,"NCA1",3,2,4,1,4,3,5,3,1,2,3,3,3,2,3,2,3,3,3,3,2,2,3,2
+"R274","Rift Valley","Engineer",22,"Commercial",15,"NCA4",2,2,3,2,3,2,4,5,4,4,4,4,4,3,2,3,3,4,3,4,3,2,3,4
+"R275","Rift Valley","Contractor",4,"Institutional",8,"NCA3",4,4,5,3,4,3,4,4,3,4,4,3,4,4,5,3,5,3,4,4,4,4,2,4
+"R276","Rift Valley","Contractor",17,"Residential",38,"NCA2",4,3,2,4,4,2,2,4,2,3,2,1,4,3,3,3,2,3,2,2,2,2,2,2
+"R277","Western","Engineer",1,"Institutional",6,"NCA5",3,2,1,2,3,4,2,2,3,1,3,2,2,NA,2,2,2,1,1,1,3,3,4,4
+"R278","Nairobi","Engineer",12,"Commercial",17,"NCA7",1,1,2,2,4,5,5,4,4,3,5,4,3,NA,3,4,2,3,2,3,2,1,2,3
+"R279","Coast","Engineer",16,"Institutional",7,"NCA4",4,3,1,1,5,4,4,4,2,3,3,2,1,1,1,2,4,4,4,4,3,4,3,4
+"R280","Coast","Site Supervisor",7,"Residential",10,"NCA2",3,3,4,3,2,1,2,3,2,2,4,3,2,2,2,2,1,1,1,1,3,4,3,3
+"R281","Rift Valley","Contractor",1,"Institutional",13,"NCA8",3,3,3,4,2,1,3,2,3,3,4,3,3,2,3,2,3,2,4,3,3,3,2,3
+"R282","Central","Engineer",12,"Institutional",12,"NCA8",5,3,4,3,4,3,3,4,3,4,2,3,2,2,3,2,5,3,3,NA,3,4,3,3
+"R283","Western","Engineer",4,"Institutional",12,"NCA4",3,4,4,5,4,4,3,4,3,2,3,4,4,3,3,3,3,3,4,4,4,4,3,4
+"R284","Eastern","Architect",13,"Residential",2,"NCA1",4,3,4,3,2,3,2,3,3,1,3,3,4,3,4,4,2,2,1,3,3,4,3,2
+"R285","Nairobi","Engineer",7,"Residential",4,"NCA5",4,5,3,3,2,4,2,2,5,4,3,4,3,3,2,4,2,2,2,1,3,3,2,3
+"R286","Central","Engineer",4,"Commercial",1,"NCA8",3,3,3,3,2,3,2,NA,3,2,4,4,3,4,4,4,3,3,3,2,3,3,4,3
+"R287","Central","Contractor",9,"Institutional",8,"NCA8",3,2,4,2,3,3,3,1,4,5,4,3,1,2,2,1,3,4,4,4,2,3,2,3
+"R288","Nairobi","Engineer",11,"Residential",21,"NCA7",3,2,3,5,3,3,3,2,1,2,2,3,4,4,3,4,1,4,4,4,3,4,4,4
+"R289","Western","Quantity Surveyor",14,"Commercial",4,"NCA8",2,4,4,5,4,4,2,5,3,4,5,3,5,4,4,5,3,3,4,1,3,4,4,5
+"R290","Central","Contractor",21,"Institutional",18,"NCA1",5,5,5,5,5,5,5,4,3,4,4,2,3,5,4,4,3,5,4,4,4,5,5,5
+"R291","Eastern","Architect",16,"Residential",42,"NCA5",3,2,3,3,2,3,3,1,3,4,2,4,2,2,1,1,2,3,2,3,2,3,4,2
+"R292","Central","Site Supervisor",9,"Residential",4,"NCA1",3,5,3,4,3,3,2,3,3,1,2,3,4,3,2,3,3,3,3,3,4,3,4,5
+"R293","Coast","Contractor",14,"Residential",4,"NCA6",3,4,5,5,4,4,3,4,4,3,4,NA,3,1,2,3,4,4,3,4,2,3,3,4
+"R294","Western","Site Supervisor",11,"Residential",2,"NCA7",4,3,2,4,3,2,3,5,4,4,4,5,1,1,3,2,2,3,3,2,3,3,4,3
+"R295","Coast","Engineer",6,"Residential",22,"NCA3",4,1,2,3,5,5,4,4,3,2,3,2,1,3,1,1,3,4,3,4,3,2,2,3
+"R296","Western","Engineer",9,"Commercial",5,"NCA7",3,4,2,2,3,2,2,3,5,5,4,5,4,1,3,3,3,3,3,3,4,4,2,4
+"R297","Nairobi","Architect",2,"Residential",11,"NCA1",5,4,5,4,3,4,3,4,4,4,3,3,3,1,2,2,4,4,5,5,4,5,4,4
+"R298","Rift Valley","Contractor",1,"Residential",23,"NCA7",3,1,2,3,4,3,4,3,3,2,2,3,5,4,4,3,3,3,3,2,4,3,3,3
+"R299","Rift Valley","Site Supervisor",18,"Commercial",1,"NCA4",1,2,1,2,3,3,4,3,3,3,4,4,3,4,3,4,3,3,4,4,3,3,2,3
+"R300","Coast","Engineer",23,"Residential",1,"NCA8",2,2,2,4,3,4,3,2,5,4,2,4,4,3,3,3,5,4,3,3,2,4,2,2
+"R301","Nyanza","Contractor",10,"Commercial",4,"NCA2",2,2,5,5,4,4,5,3,3,4,3,2,2,2,2,4,3,3,2,4,4,4,3,5
+"R302","Rift Valley","Contractor",5,"Residential",26,"NCA2",3,1,2,4,2,2,3,2,2,1,2,1,2,2,3,3,3,2,2,3,1,1,2,3
+"R303","Western","Contractor",20,"Commercial",19,"NCA2",3,2,2,2,4,2,2,2,4,3,3,4,4,5,3,3,1,3,3,3,4,4,3,4
+"R304","Nairobi","Contractor",13,"Commercial",2,"NCA3",5,3,4,5,4,4,3,2,5,5,5,4,3,4,3,2,3,NA,4,4,4,5,5,4
+"R305","Central","Contractor",8,"Residential",3,"NCA7",5,4,4,5,3,4,2,3,2,2,4,2,4,2,5,3,5,5,4,3,4,4,4,4
+"R306","Nairobi","Quantity Surveyor",13,"Institutional",21,"NCA7",4,4,3,3,4,4,4,4,2,2,2,3,3,5,4,5,5,4,3,5,2,1,2,3
+"R307","Eastern","Site Supervisor",1,"Institutional",10,"NCA2",3,2,3,3,3,3,3,4,4,3,5,3,4,4,3,4,2,2,3,2,4,3,3,2
+"R308","Central","Architect",22,"Commercial",22,"NCA7",3,4,3,4,3,5,5,5,5,4,2,3,3,4,4,3,5,4,5,5,2,3,3,2
+"R309","Nairobi","Architect",2,"Commercial",17,"NCA8",3,2,2,3,5,4,5,4,2,3,1,1,4,3,4,2,3,2,3,3,2,2,3,3
+"R310","Rift Valley","Contractor",2,"Residential",4,"NCA6",3,5,3,4,4,NA,2,3,4,4,3,3,1,1,3,2,2,1,2,1,4,5,4,4
+"R311","Central","Engineer",7,"Commercial",2,"NCA6",4,3,4,4,3,1,1,2,3,2,3,3,4,3,3,5,2,2,1,2,5,2,3,4
+"R312","Rift Valley","Architect",6,"Commercial",16,"NCA4",3,2,1,1,4,5,4,4,3,2,5,4,NA,3,3,4,3,2,1,2,4,3,2,3
+"R313","Nairobi","Contractor",6,"Commercial",43,"NCA4",1,2,2,1,1,1,2,1,3,3,4,2,2,3,5,3,2,2,1,3,1,1,2,1
+"R314","Rift Valley","Quantity Surveyor",7,"Commercial",11,"NCA6",3,3,1,3,3,2,2,3,4,5,4,4,3,4,3,4,4,4,3,3,4,3,4,4
+"R315","Eastern","Site Supervisor",17,"Residential",7,"NCA4",5,4,5,5,4,2,3,3,4,4,4,4,4,3,3,4,2,3,4,4,3,5,4,2
+"R316","Nairobi","Engineer",3,"Institutional",16,"NCA1",2,2,2,3,2,4,2,2,3,2,3,4,2,2,2,1,2,3,3,3,2,3,1,3
+"R317","Nairobi","Architect",13,"Institutional",3,"NCA4",3,3,3,3,4,4,3,3,3,3,2,3,5,3,4,4,4,4,3,3,3,3,5,5
+"R318","Nairobi","Contractor",10,"Institutional",20,"NCA3",2,2,4,2,4,3,5,1,3,3,3,3,2,3,4,3,3,4,4,4,5,3,4,3
+"R319","Central","Contractor",6,"Residential",25,"NCA2",3,3,4,4,4,5,3,5,4,3,4,2,2,3,2,2,4,3,4,5,3,4,3,4
+"R320","Nairobi","Contractor",16,"Residential",8,"NCA4",2,1,2,4,3,3,2,3,1,3,1,2,1,2,2,1,1,2,2,2,2,2,3,2
+"R321","Coast","Engineer",9,"Institutional",6,"NCA2",3,4,4,3,2,2,3,3,3,3,3,5,5,5,4,4,5,4,5,4,2,3,5,3
+"R322","Rift Valley","Site Supervisor",5,"Institutional",29,"NCA1",2,3,3,3,1,3,3,2,5,3,4,4,2,2,1,3,2,1,2,2,2,2,2,2
+"R323","Nyanza","Site Supervisor",6,"Institutional",1,"NCA8",3,4,3,2,2,5,5,4,4,3,4,4,3,4,3,3,3,3,2,4,5,5,5,5
+"R324","Nairobi","Site Supervisor",8,"Institutional",12,"NCA4",3,3,3,2,3,2,1,3,4,4,2,4,4,5,3,4,3,1,1,1,2,3,2,2
+"R325","Central","Architect",5,"Commercial",41,"NCA7",5,5,5,5,2,4,2,3,2,2,2,3,3,2,2,2,3,4,4,2,2,2,2,3
+"R326","Nairobi","Site Supervisor",10,"Residential",11,"NCA5",3,4,3,3,4,4,3,4,2,3,2,3,2,3,3,3,1,1,2,1,2,2,1,2
+"R327","Rift Valley","Quantity Surveyor",11,"Institutional",9,"NCA8",2,1,3,3,3,2,1,3,1,1,1,2,1,1,1,1,4,4,2,4,1,2,2,1
+"R328","Rift Valley","Engineer",10,"Institutional",20,"NCA3",4,4,4,4,4,2,3,3,4,1,2,3,3,3,4,5,4,5,5,5,5,4,4,5
+"R329","Nairobi","Site Supervisor",12,"Institutional",1,"NCA8",3,1,1,NA,3,3,3,5,4,4,3,4,4,2,3,2,1,3,2,2,3,1,3,3
+"R330","Central","Contractor",21,"Institutional",10,"NCA4",2,3,3,3,2,3,3,NA,5,3,2,3,3,3,2,3,2,2,2,2,3,4,5,5
+"R331","Rift Valley","Engineer",10,"Commercial",18,"NCA2",4,4,4,4,3,2,4,4,5,5,4,4,4,2,1,4,3,1,2,1,3,2,4,3
+"R332","Nairobi","Contractor",16,"Commercial",1,"NCA1",3,3,2,4,3,4,3,4,4,2,3,4,4,4,4,5,3,3,2,2,3,3,3,4
+"R333","Nyanza","Site Supervisor",10,"Residential",1,"NCA4",3,4,5,4,5,5,5,5,4,3,3,3,2,3,4,2,4,4,5,4,5,4,5,5
+"R334","Rift Valley","Contractor",9,"Institutional",20,"NCA2",3,3,2,3,4,3,3,4,4,3,4,5,3,3,4,3,4,5,4,3,3,2,3,3
+"R335","Coast","Contractor",11,"Residential",24,"NCA4",4,3,4,4,4,5,3,5,4,4,3,3,3,4,4,2,3,3,3,3,5,5,5,5
+"R336","Western","Contractor",12,"Commercial",44,"NCA7",2,1,1,2,1,4,2,2,3,3,3,2,2,1,2,3,3,4,2,2,2,2,2,3
+"R337","Central","Contractor",7,"Residential",38,"NCA4",5,4,4,4,4,2,4,3,3,3,3,4,3,4,4,2,4,4,1,2,3,3,4,3
+"R338","Central","Contractor",20,"Commercial",5,"NCA5",1,1,1,1,3,2,3,3,4,4,2,4,5,2,1,1,3,4,3,3,3,2,3,3
+"R339","Central","Contractor",16,"Commercial",3,"NCA6",3,2,3,4,2,1,3,1,3,3,2,3,3,3,4,4,2,4,3,3,2,4,4,3
+"R340","Eastern","Site Supervisor",13,"Residential",6,"NCA4",3,4,2,5,5,5,5,5,3,1,5,2,4,3,3,4,4,2,5,3,4,4,4,3
+"R341","Central","Architect",2,"Residential",6,"NCA3",2,3,3,3,1,2,3,2,4,2,4,2,4,3,1,2,4,3,4,4,2,3,1,3
+"R342","Western","Site Supervisor",13,"Residential",3,"NCA2",1,2,2,2,2,3,3,2,5,5,4,4,5,5,4,5,5,5,4,5,3,3,2,2
+"R343","Nairobi","Site Supervisor",14,"Commercial",8,"NCA4",3,3,2,3,2,2,1,2,2,3,2,2,1,1,3,1,2,2,1,2,3,3,3,4
+"R344","Nairobi","Engineer",8,"Residential",13,"NCA7",3,3,4,2,2,2,4,2,2,2,3,2,3,3,4,3,3,4,2,3,5,3,4,4
+"R345","Nairobi","Architect",17,"Residential",4,"NCA7",4,3,3,5,2,1,1,2,4,3,5,3,2,3,1,2,4,4,2,3,3,2,3,3
+"R346","Rift Valley","Site Supervisor",28,"Residential",25,"NCA6",5,4,4,4,4,3,2,2,5,4,5,4,2,3,3,3,3,3,4,3,5,5,5,5
+"R347","Rift Valley","Site Supervisor",15,"Commercial",19,"NCA6",3,2,2,2,3,2,4,3,2,2,2,3,3,4,4,5,3,2,2,1,1,1,2,1
+"R348","Nairobi","Architect",20,"Institutional",10,"NCA2",4,5,4,3,3,3,2,2,5,4,5,4,1,3,3,2,4,4,5,4,4,5,4,4
+"R349","Rift Valley","Site Supervisor",8,"Institutional",2,"NCA7",1,2,2,2,1,1,1,2,3,2,3,3,3,2,3,2,1,2,2,3,1,2,2,1
+"R350","Central","Site Supervisor",16,"Residential",1,"NCA3",4,4,4,4,4,4,3,4,3,2,2,4,2,1,1,2,4,4,4,3,4,4,3,4
+"R351","Coast","Architect",9,"Residential",1,"NCA3",2,2,3,4,1,2,3,4,3,4,4,2,1,2,1,2,3,3,4,5,3,3,4,3
+"R352","Coast","Contractor",23,"Commercial",3,"NCA2",3,4,3,4,5,4,5,4,1,2,3,3,2,3,1,4,1,3,3,2,3,3,4,3
+"R353","Nyanza","Engineer",13,"Commercial",3,"NCA8",2,4,4,3,3,3,3,2,4,4,5,4,5,5,3,5,3,3,3,2,4,5,5,5
+"R354","Central","Architect",20,"Commercial",9,"NCA5",2,2,2,2,2,3,2,2,4,3,4,3,3,4,5,3,3,5,5,5,3,4,4,3
+"R355","Rift Valley","Architect",5,"Commercial",14,"NCA4",1,2,2,2,2,3,1,4,4,5,3,4,3,4,4,4,1,1,3,2,3,2,2,3
+"R356","Western","Architect",7,"Institutional",12,"NCA6",3,2,3,4,3,4,4,3,3,1,3,3,3,3,4,3,5,5,5,4,3,1,4,2
+"R357","Nyanza","Architect",3,"Residential",9,"NCA7",4,3,5,5,3,2,2,3,3,4,3,1,3,3,2,4,3,5,4,3,4,3,3,4
+"R358","Coast","Contractor",22,"Residential",10,"NCA8",4,3,4,4,2,3,3,3,1,1,3,2,3,3,4,4,4,3,3,3,2,2,3,2
+"R359","Nairobi","Site Supervisor",20,"Residential",22,"NCA3",4,4,5,3,3,2,5,4,2,3,3,3,4,4,3,3,3,3,3,4,4,5,4,4
+"R360","Western","Engineer",10,"Residential",2,"NCA4",2,1,2,2,3,4,5,3,2,2,2,2,4,4,5,4,4,4,5,4,5,4,4,3
+"R361","Central","Site Supervisor",5,"Residential",1,"NCA8",3,3,3,2,4,3,3,2,1,2,3,2,3,4,4,3,4,4,3,2,4,4,5,3
+"R362","Rift Valley","Contractor",14,"Commercial",1,"NCA6",3,3,3,4,4,4,4,5,5,5,4,4,3,2,3,3,5,5,4,5,4,2,2,3
+"R363","Eastern","Architect",13,"Commercial",7,"NCA8",2,1,2,2,2,1,3,2,1,2,1,2,1,3,2,1,1,2,1,2,1,2,1,1
+"R364","Nairobi","Architect",19,"Commercial",24,"NCA4",3,3,2,3,2,2,2,2,2,3,3,4,3,4,3,3,2,3,2,1,2,3,3,2
+"R365","Nyanza","Architect",3,"Commercial",24,"NCA6",3,4,3,3,4,2,5,5,2,3,3,2,4,NA,5,5,5,5,5,5,2,3,3,2
+"R366","Coast","Engineer",4,"Residential",13,"NCA4",2,2,3,3,2,3,2,2,2,2,4,2,1,3,2,3,1,3,2,2,3,2,2,3
+"R367","Central","Contractor",2,"Residential",46,"NCA5",4,4,2,3,2,1,2,1,1,2,3,2,2,1,3,2,2,2,2,1,1,1,1,2
+"R368","Rift Valley","Architect",18,"Commercial",21,"NCA7",1,3,3,3,2,2,4,5,4,4,2,3,3,2,5,4,5,5,4,5,3,3,3,3
+"R369","Central","Engineer",18,"Institutional",1,"NCA6",4,5,3,4,3,4,4,2,5,4,4,5,1,2,3,2,2,3,4,3,4,3,3,3
+"R370","Nairobi","Engineer",15,"Residential",2,"NCA5",3,2,1,1,3,NA,2,2,4,5,4,3,3,3,4,1,4,4,2,3,3,2,3,2
+"R371","Western","Site Supervisor",10,"Residential",42,"NCA5",4,5,4,4,4,4,3,2,5,4,5,4,5,2,5,5,5,5,5,5,3,4,4,4
+"R372","Rift Valley","Quantity Surveyor",11,"Residential",8,"NCA1",3,2,3,3,3,1,3,2,4,5,2,4,4,5,3,5,5,5,5,5,4,4,2,4
+"R373","Rift Valley","Contractor",19,"Residential",27,"NCA7",3,3,4,2,5,4,5,5,4,3,3,3,4,5,4,3,3,2,1,2,3,4,5,4
+"R374","Eastern","Contractor",12,"Residential",25,"NCA1",2,4,3,4,5,2,3,3,3,3,3,4,4,2,3,3,3,3,2,2,2,2,2,2
+"R375","Central","Quantity Surveyor",6,"Commercial",20,"NCA1",3,4,4,4,2,1,2,1,5,5,5,5,5,3,3,3,4,4,4,4,3,3,5,4
+"R376","Coast","Contractor",2,"Institutional",16,"NCA6",3,4,2,2,5,4,5,5,3,4,4,2,4,4,4,4,3,4,5,5,5,5,5,4
+"R377","Western","Architect",15,"Residential",2,"NCA7",4,3,4,4,3,4,4,4,4,5,5,5,5,3,4,5,2,3,3,3,4,4,4,5
+"R378","Western","Architect",13,"Institutional",4,"NCA5",3,3,2,4,4,4,5,5,4,2,2,3,4,3,4,2,4,2,4,2,2,4,3,3
+"R379","Coast","Contractor",16,"Institutional",14,"NCA3",4,5,5,5,2,3,3,3,2,2,2,4,3,2,3,2,2,4,3,4,5,2,4,3
+"R380","Central","Contractor",12,"Residential",42,"NCA4",3,2,2,2,4,4,5,5,1,2,1,3,3,4,4,4,2,4,2,3,2,2,1,1
+"R381","Rift Valley","Contractor",5,"Commercial",1,"NCA2",4,4,5,3,4,2,5,5,4,5,5,5,4,4,4,3,4,5,4,4,3,5,4,4
+"R382","Coast","Engineer",2,"Commercial",17,"NCA2",3,4,2,3,3,3,2,3,3,2,4,3,3,5,5,4,3,4,2,4,2,2,2,4
+"R383","Rift Valley","Architect",2,"Residential",4,"NCA3",3,3,3,2,4,4,4,5,1,4,3,3,1,1,2,1,4,3,3,3,2,5,3,3
+"R384","Rift Valley","Site Supervisor",11,"Commercial",4,"NCA2",3,1,2,2,3,2,3,3,2,NA,3,2,4,4,5,3,4,4,4,5,4,5,4,5
+"R385","Rift Valley","Architect",9,"Residential",7,"NCA3",4,4,5,5,2,NA,2,4,1,3,3,2,3,4,2,1,2,2,2,3,4,2,3,3
+"R386","Nairobi","Contractor",1,"Institutional",26,"NCA5",2,3,3,4,5,4,3,4,4,4,5,4,4,4,4,4,3,2,4,4,4,3,4,4
+"R387","Rift Valley","Engineer",5,"Commercial",2,"NCA4",1,1,3,2,2,1,1,1,3,2,3,3,2,1,2,1,3,2,2,2,3,3,3,3
+"R388","Nyanza","Engineer",7,"Residential",5,"NCA4",3,3,4,4,2,3,2,5,3,4,3,3,3,2,3,3,3,2,3,2,4,3,4,4
+"R389","Central","Engineer",13,"Residential",7,"NCA2",3,2,3,3,2,3,3,4,4,4,4,3,3,4,3,4,3,2,2,1,3,4,2,2
+"R390","Central","Architect",12,"Institutional",11,"NCA1",2,5,4,5,5,5,5,4,4,4,4,4,4,3,3,5,3,4,3,3,3,3,4,4
+"R391","Nyanza","Contractor",16,"Residential",17,"NCA1",5,4,2,3,3,3,3,1,3,4,3,3,4,4,2,5,1,3,2,2,2,2,2,2
+"R392","Nairobi","Engineer",1,"Commercial",29,"NCA4",5,5,4,3,5,4,4,4,4,3,4,5,3,3,2,3,3,2,2,3,3,3,5,4
+"R393","Nairobi","Architect",3,"Residential",8,"NCA6",2,5,3,4,3,4,3,3,3,4,1,2,3,3,3,3,3,3,3,2,4,4,4,4
+"R394","Nairobi","Site Supervisor",4,"Residential",1,"NCA4",4,2,2,1,2,2,3,2,2,3,3,4,2,2,3,2,4,4,4,5,3,3,3,2
+"R395","Nairobi","Site Supervisor",15,"Commercial",18,"NCA8",4,4,5,4,4,4,2,2,4,4,2,3,4,3,3,3,5,5,5,5,2,2,2,3
+"R396","Rift Valley","Site Supervisor",11,"Residential",2,"NCA2",4,3,3,3,2,2,4,3,3,NA,2,3,2,2,3,3,3,4,3,1,3,3,3,2
+"R397","Coast","Contractor",12,"Residential",17,"NCA8",3,4,2,3,5,4,3,3,3,2,2,2,3,4,4,2,3,3,2,3,2,3,4,2
+"R398","Nairobi","Site Supervisor",13,"Commercial",2,"NCA8",1,3,4,2,2,3,3,2,2,2,3,2,2,3,2,3,4,4,3,3,5,3,3,4
+"R399","Coast","Architect",7,"Residential",8,"NCA3",2,3,2,1,3,2,1,2,2,1,2,2,1,2,2,2,2,2,2,3,2,1,1,2
+"R400","Nairobi","Contractor",4,"Commercial",50,"NCA3",3,3,2,3,3,3,2,2,1,1,2,1,2,2,2,2,2,2,3,2,2,2,1,2
+"R401","Coast","Contractor",9,"Residential",18,"NCA8",3,5,5,5,3,5,4,3,5,5,5,5,4,3,3,3,2,3,3,NA,4,5,3,4
+"R402","Central","Contractor",10,"Residential",2,"NCA6",4,4,4,2,2,2,2,3,4,3,3,3,5,5,4,4,1,2,2,2,3,3,3,3
+"R403","Nyanza","Contractor",9,"Residential",1,"NCA3",5,3,5,3,4,4,2,1,4,4,5,5,2,2,3,2,3,3,3,3,2,5,2,3
+"R404","Nyanza","Architect",13,"Residential",15,"NCA1",2,2,4,2,3,3,4,4,4,4,2,4,1,3,3,2,5,4,4,3,1,2,2,2
+"R405","Nairobi","Engineer",23,"Institutional",5,"NCA2",4,3,4,4,2,3,2,2,3,4,3,3,4,2,3,3,3,2,4,3,4,5,4,NA
+"R406","Western","Contractor",12,"Institutional",5,"NCA1",2,2,1,1,4,3,3,3,2,3,2,2,2,2,3,4,4,5,4,4,2,3,2,2
+"R407","Coast","Contractor",10,"Residential",7,"NCA6",3,3,3,3,4,2,2,3,2,1,2,3,3,3,3,2,3,3,4,3,2,4,3,2
+"R408","Rift Valley","Site Supervisor",11,"Institutional",3,"NCA3",4,3,3,5,3,5,3,3,1,1,1,3,4,5,2,4,3,3,3,4,2,2,2,3
+"R409","Central","Architect",18,"Commercial",25,"NCA3",2,2,3,4,2,3,2,1,2,3,4,4,3,3,2,2,3,3,3,4,2,3,2,2
+"R410","Coast","Site Supervisor",2,"Residential",8,"NCA7",5,3,3,4,3,3,2,2,5,4,2,3,4,5,3,3,3,4,3,3,1,3,3,3
+"R411","Nyanza","Site Supervisor",5,"Residential",7,"NCA1",4,5,3,5,3,5,4,3,4,3,5,5,5,4,4,3,5,2,3,3,4,3,3,4
+"R412","Rift Valley","Contractor",11,"Residential",19,"NCA1",3,5,3,2,2,3,2,1,3,4,4,3,4,2,4,4,3,2,3,3,3,2,4,2
+"R413","Nyanza","Contractor",13,"Residential",7,"NCA2",4,4,5,3,2,3,3,3,2,1,2,1,3,3,1,4,2,1,1,1,3,4,3,4
+"R414","Coast","Site Supervisor",2,"Residential",3,"NCA8",4,5,3,4,4,4,4,3,3,4,4,3,4,1,3,4,3,3,3,3,4,2,3,4
+"R415","Nyanza","Quantity Surveyor",26,"Commercial",4,"NCA1",4,3,4,4,1,2,4,3,2,2,3,3,3,4,3,2,4,4,4,4,4,2,2,3
+"R416","Coast","Contractor",17,"Residential",33,"NCA2",3,4,3,3,5,3,3,5,5,3,4,4,3,1,2,2,4,3,3,3,2,1,1,1
+"R417","Coast","Contractor",3,"Residential",1,"NCA1",3,3,2,1,1,2,3,2,3,4,3,3,1,3,2,3,2,2,1,2,3,3,3,3
+"R418","Nairobi","Contractor",11,"Commercial",10,"NCA5",3,3,3,1,2,1,1,2,3,1,1,2,4,2,2,3,3,5,3,5,3,3,3,2
+"R419","Nairobi","Quantity Surveyor",14,"Residential",2,"NCA2",2,1,1,3,4,2,4,4,3,4,3,2,3,3,4,4,1,1,2,4,2,3,3,3
+"R420","Nairobi","Site Supervisor",9,"Residential",14,"NCA6",3,3,3,5,2,2,3,3,2,3,4,2,1,2,2,2,2,2,2,3,2,2,1,1
